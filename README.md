@@ -1,35 +1,63 @@
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D11,50:1C1613,100:FF6B1A&height=200&section=header&text=R9%20STUDIO&fontSize=56&fontColor=F3F4F6&fontAlignY=38&desc=Marketing%20de%20Performance%20%E2%80%A2%20Engenharia%20Web%20%E2%80%A2%20Automa%C3%A7%C3%A3o&descAlignY=62&descSize=17&animation=fadeIn" alt="Banner R9 Studio" />
 
-# R9 — Marketing Digital, Web & Automação
+  <a href="https://r9cliente.github.io">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=3000&pause=900&color=FF6B1A&center=true&vCenter=true&width=640&lines=Google+Ads+%26+Meta+Ads+orientados+a+convers%C3%A3o;Landing+Pages+ultrarr%C3%A1pidas+em+HTML+%26+CSS;Automa%C3%A7%C3%A3o+com+Python%2C+TypeScript+%26+Apps+Script;Apps+Desktop+em+Python+%2B+CI%2FCD+no+GitHub+Actions" alt="Typing SVG" />
+  </a>
 
-**Performance orientada a conversão • Landing Pages • Infraestrutura Web • Automação**
-
-[[https://img.shields.io/badge/Site_Oficial-r9cliente.github.io-FF6B1A?style=for-the-badge&logo=googlechrome&logoColor=white]](https://r9cliente.github.io)
-[[https://img.shields.io/badge/S%C3%A3o_Jos%C3%A9,_SC-Brasil-141820?style=for-the-badge]](https://r9cliente.github.io)
-
+  <p>
+    <a href="https://r9cliente.github.io"><img src="https://img.shields.io/badge/SITE_OFICIAL-r9cliente.github.io-FF6B1A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site Oficial" /></a>
+    <a href="https://github.com/r9cliente?tab=repositories"><img src="https://img.shields.io/badge/PROJETOS-GitHub-141820?style=for-the-badge&logo=github&logoColor=F3F4F6" alt="Repositórios" /></a>
+    <img src="https://img.shields.io/badge/S%C3%A3o_Jos%C3%A9,_SC-Brasil-141820?style=for-the-badge&logo=googlemaps&logoColor=FF6B1A" alt="Localização" />
+  </p>
 </div>
 
-### Sobre
+<br/>
 
-A **R9** une marketing de performance (**Google Ads**, **Meta Ads**, lançamentos de ofertas e produção **+ Mídias**) com engenharia prática de **front-end, automação de processos e infraestrutura web** para negócios locais e e-commerces.
+## ⚡ O que construímos na R9
 
-- **Foco em Conversão:** funis de anúncios, páginas rápidas em HTML/CSS e rastreamento de leads.
-- **Automação & Produtividade:** scripts e fluxos sob medida com Python, TypeScript e Google Apps Script.
-- **Infraestrutura & Ferramentas:** gestão de sites/hospedagem e apps desktop em Python com build automatizado via GitHub Actions.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center">🎯 Performance & Funis</h3>
+      <p align="center">Tráfego pago focado em vendas (<b>Google Ads</b> e <b>Meta Ads</b>), lançamentos de ofertas, produção <b>+ Mídias</b> e rastreamento de leads para negócios locais e e-commerce.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">⚙️ Automação & Dados</h3>
+      <p align="center">Fluxos operacionais, integrações e ferramentas internas em <b>Python</b>, <b>TypeScript</b> e <b>Google Apps Script</b> para escalar rotinas de agência e logística.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">🖥️ Infra & Desktop</h3>
+      <p align="center">Gestão de servidores/hospedagem para dezenas de sites, landing pages em <b>GitHub Pages</b> e utilitários Windows (DSP de áudio) com build via <b>GitHub Actions</b>.</p>
+    </td>
+  </tr>
+</table>
 
-### Stack & Ferramentas
+<br/>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Apps Script" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/GitHub_Pages-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages" />
-</p>
+## 🛠️ Stack Principal
 
-### Em Destaque
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,ts,js,py,git,github,githubactions,vscode&theme=dark&perline=9" alt="Tech Stack" />
+</div>
 
-- **[r9cliente.github.io](https://github.com/r9cliente/r9cliente.github.io)** — Landing page oficial da R9 hospedada no GitHub Pages.
-- **Projetos Privados & P&D** — Ferramentas internas de automação de agência, fluxos operacionais e aplicativos desktop (DSP de áudio, utilitários Windows).
+<br/>
+
+## 📊 Estatísticas & Atividade
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=r9cliente&show_icons=true&hide_border=false&bg_color=0E1117&title_color=FF6B1A&icon_color=FF6B1A&text_color=E2E8F0&border_color=232A36&include_all_commits=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=r9cliente&layout=compact&hide_border=false&bg_color=0E1117&title_color=FF6B1A&text_color=E2E8F0&border_color=232A36" alt="Top Languages" />
+</div>
+
+<br/>
+
+## 🚀 Projetos em Destaque
+
+- 🌐 **[r9cliente.github.io](https://github.com/r9cliente/r9cliente.github.io)** — Landing page oficial da **R9** focada em alta conversão, hospedada no GitHub Pages.
+- 🎧 **StepSense C3 DSP** *(Privado / P&D)* — Aplicativo desktop Windows (Python + DSP em tempo real) com realce adaptativo de passos, áudio espacial HRTF 7.1, EQ de 10 bandas, saída dupla para live (OBS) e compilação `.exe` automática via GitHub Actions.
+- ⚡ **Agency Flow & Automações** *(Privado)* — Ferramentas internas de gestão, operação e produtividade em TypeScript e Google Apps Script.
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B1A,50:1C1613,100:0B0D11&height=110&section=footer" alt="Footer" />
+</div>
